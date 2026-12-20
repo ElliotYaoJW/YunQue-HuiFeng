@@ -1,0 +1,18 @@
+{
+  "name": "yun-que-hui-feng",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "build:test": "node build.cjs --test",
+    "build:web": "node build.cjs --web",
+    "typecheck": "tsc --project tsconfig.json",
+    "test": "node test.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "esbuild": "0.25.10",
+    "typescript": "5.9.3",
+    "@types/three": "0.180.0"
+  }
+}

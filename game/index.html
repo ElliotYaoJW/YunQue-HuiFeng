@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>云阙 · 回锋　|　空楼闻钟</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122533"><style>__STYLE__</style></head>
+<body>
+<canvas id="world"></canvas>
+<div id="game" hidden>
+<div id="cutscene" hidden><div id="subtitle"><b></b><span></span></div><small id="skip"></small></div>
+<canvas id="markers"></canvas>
+<div id="vignette"></div><div id="injury"></div><div id="light"></div>
+<div class="stats">
+ <span class="disk round"><svg viewBox="0 0 60 60"><path d="M30 3L25 14L28 39H32L35 14ZM19 38Q30 43 41 38L45 35M30 41V53M27 53H33M18 35Q8 16 24 11M42 35Q52 16 36 11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+ <div class="meter"><div class="statname"><b>归城剑客</b><small id="health"></small></div><div class="hp"><i id="hp"></i></div>
+ <div class="chips"><span id="leaves"></span><span id="medicine"></span></div></div>
+</div>
+<div id="quest"><b id="location"></b><div id="task"></div><small id="extra"></small></div>
+<div id="boss" hidden><span id="chief"></span><div class="hp"><i id="bossLife"></i></div><div class="armor"><i id="bossArmor"></i></div><small id="phase"></small></div>
+<div id="combo" hidden><b id="hits"></b> 连斩</div>
+<div id="place" hidden><span></span><b></b></div>
+<div id="talk" hidden><b></b><small></small></div>
+<div id="guide" hidden></div>
+<div id="cue" hidden></div>
+<div id="keys"></div>
+<div id="utilities"><span id="record"></span><span id="perf"></span><span id="pauseTip">Tab 剑谱　Esc 暂停</span></div>
+</div>
+<section id="title">
+<div id="coat"></div>
+<div class="headline"><div class="series"><i></i>云 阙　·　回 锋<i></i></div><h1>空楼闻钟<span class="stamp">剑<br>录</span></h1><div class="verse">两声撤，三声归。古城一夜无声。</div>
+<div class="menu" id="entry" inert>
+<button data-do="continue" hidden>续　行<em id="saveLabel"></em></button>
+<button data-do="start">踏入古城<em>完整旅程</em></button>
+<button data-do="duel">剑碑再战<em>直入鸣钟台</em></button>
+<button data-do="gallery">观物阁<em>三维鉴赏</em></button>
+<button data-do="epilogue" hidden>回看归城</button>
+<button data-do="manual">剑术谱</button>
+<button data-do="prefs">音画与操作</button>
+</div></div>
+<div class="bottom"><span>单人 · 键鼠操作　 /　 进度保存在本机</span><button data-do="full">全屏　⛶</button></div>
+</section>
+<section id="gallery" hidden>
+ <div class="caption"><span>云 阙　·　观 物 阁</span><h2 id="who">归城剑客</h2><p id="details"></p></div>
+ <div class="gallerytabs"><button data-do="sword">剑客</button><button data-do="beast">守兽</button><button data-do="bell">古钟</button><button data-do="scene">破甲一瞬</button></div>
+ <div class="gallerytools"><button data-do="close">近景</button><button data-do="spin">旋转</button><button data-do="pose" id="pose">切换动作</button><button data-do="crack" id="crack" hidden>切换护腕</button><button data-do="sideways" id="sideways">侧看步行</button><button id="turnaround" data-do="turnaround">折返</button><button id="pace" data-do="pace">常速</button><button data-do="still">定格</button><button data-do="advance" id="advance" hidden>下一帧</button><button data-do="home">返回</button></div>
+ <small id="viewhelp">按住拖动旋转　·　滚轮缩放　·　右键拖动升降</small>
+ <div id="take" hidden>
+   <button data-do="roll">慢放</button><input type="range" min="0" max="1178" value="545" id="scrub" aria-label="破甲时刻"><span id="takeTime">545 ms</span>
+   <button data-do="reverse">左腕</button><button data-do="original">原机位</button><button data-do="hide">隐藏界面</button><button data-do="home">返回</button>
+ </div>
+</section>
+<div id="coverload" hidden><div><span class="stamp">云<br>阙</span><h2 id="loading">载入中</h2><div class="loadline"></div></div></div>
+<div id="overlay" hidden><div id="panel"></div></div>
+<div id="error" hidden></div>
+<script>__JS__</script></body></html>
