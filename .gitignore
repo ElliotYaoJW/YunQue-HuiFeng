@@ -1,0 +1,30 @@
+# 本地依赖和系统缓存
+node_modules/
+.pnpm-store/
+__pycache__/
+*.pyc
+*.blend[0-9]*
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+
+# 生成的游戏、试拍画面及回归测试结果
+/trial.html
+/site/
+/game/*.html
+!/game/index.html
+/云阙回锋-空楼闻钟.html
+/YunQue-HuiFeng.html
+/impact/*.wav
+/motion/
+/results/
+/release/
+/tour/
+/web-qa/
+*.mp4
+*.m4a
+*.zip
+*.pcm
